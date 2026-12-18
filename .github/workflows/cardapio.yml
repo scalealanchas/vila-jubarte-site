@@ -1,0 +1,21 @@
+name: Atualizar cardápio
+on:
+  schedule:
+    - cron: "17 9 * * *"   # todo dia às 6h17 (Brasília)
+  workflow_dispatch:
+  push:
+    paths: ["tools/gerar_cardapio.py"]
+permissions:
+  contents: write
+jobs:
+  cardapio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/gerar_cardapio.py
+      - name: Salvar se mudou
+        run: |
+          git config user.name "Vila Jubarte"
+          git config user.email "contato@vilajubarteilhabela.com.br"
+          git add cardapio
+          git diff --cached --quiet || (git commit -m "Cardápio atualizado do sistema" && git push)

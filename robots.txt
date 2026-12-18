@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Buscadores e assistentes de IA podem ler o site (ajuda a Vila aparecer em respostas do Google, ChatGPT, Perplexity e afins)
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://vilajubarteilhabela.com.br/sitemap.xml
