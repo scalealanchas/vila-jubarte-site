@@ -131,7 +131,7 @@ PAGINA = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js?v=2"></script>
 <script type="application/ld+json">{schema}</script>
 <style>
 :root{{--pedra:#EEF1F4;--marinho:#123258;--abismo:#0B1E36;--sub:#44566C;--linha:#DDE3EA}}
