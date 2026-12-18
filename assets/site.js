@@ -156,7 +156,7 @@
       } catch (err) {}
     }
     try { localStorage.setItem(CH_LEAD, nome); } catch (err) {}
-    dataLayer.push({ event: 'lead_whatsapp', local: modal.dataset.origem });
+    dataLayer.push({ event: 'generate_lead', local: modal.dataset.origem, lead_origem: 'popup_whatsapp' });
     var destino = linkZap(nome, modal.dataset.href);
     fechar();
     setTimeout(function () { location.href = destino; }, 150);
