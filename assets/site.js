@@ -72,7 +72,7 @@
   }
 
   // ---------- Pop-up antes do WhatsApp: grava nome + WhatsApp + UTM na planilha "Lead Vila Jubarte" ----------
-  var LEAD_URL = ''; // URL /exec do Apps Script "Leads Vila Jubarte"
+  var LEAD_URL = 'https://script.google.com/macros/s/AKfycbwsY4CRfDOlPs9l8Fs6_WrOCE6F2CrkcZCq_d2YDP8-aIi_ZDfO-VNSgzQf_YHIeTFc/exec'; // Apps Script "Leads Vila Jubarte"
   var ZAP = '5512997064975';
   var CH_LEAD = 'vj_lead_v1', CH_UTM = 'vj_utm_v1';
   var CAMPOS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid'];
