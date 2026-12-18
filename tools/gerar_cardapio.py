@@ -190,6 +190,7 @@ footer a{{color:#fff}}
 
 
 def main():
+    os.makedirs(os.path.dirname(DADOS), exist_ok=True)
     try:
         secoes = baixar()
         with open(DADOS, "w", encoding="utf-8") as f:
