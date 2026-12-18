@@ -1,0 +1,912 @@
+[
+ {
+  "nome": "Café da manhã",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Buffet de café da manhã",
+    "preco": 55.0,
+    "desc": "Por pessoa",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Cafés Quentes ☕",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Expresso",
+    "preco": 7.0,
+    "desc": "",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Expresso duplo",
+    "preco": 10.0,
+    "desc": "",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Café com leite",
+    "preco": 9.0,
+    "desc": "Coado, com leite quente.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Coado no filtro",
+    "preco": 12.0,
+    "desc": "Na jarrinha de vidro, com xícara.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Coado para dois",
+    "preco": 20.0,
+    "desc": "Jarra no filtro e duas xícaras.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Latte",
+    "preco": 15.0,
+    "desc": "Leite integral ou de aveia.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Cappuccino",
+    "preco": 19.0,
+    "desc": "Espuma alta e cacau por cima.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Cappuccino com Avelã e Chantilly",
+    "preco": 24.0,
+    "desc": "Cappuccino com creme de avelã e chantilly.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Cafés e Chás Gelados",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Café Cremoso",
+    "preco": 16.0,
+    "desc": "Creme de café solúvel batido no leite. Contém açúcar.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Aerocano",
+    "preco": 14.0,
+    "desc": "Expresso duplo vaporizado, servido com gelo.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Frapê",
+    "preco": 25.0,
+    "desc": "Café batido com sorvete.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Matcha Latte",
+    "preco": 22.0,
+    "desc": "Matcha com leite e gelo, com menta ou geleia de morango.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Milkshake · 300 ml",
+    "preco": 25.0,
+    "desc": "Chocolate, Ovomaltine, doce de leite ou cappuccino.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Chá Gelado de Hibisco com Gengibre",
+    "preco": 12.0,
+    "desc": "",
+    "porcao": "200 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Chá Gelado de Mate com Limão",
+    "preco": 12.0,
+    "desc": "",
+    "porcao": "200 ml",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Outras Bebidas",
+  "intro": "Sucos, chás, refrigerantes e água.",
+  "itens": [
+   {
+    "nome": "Suco de Laranja",
+    "preco": 13.0,
+    "desc": "Natural, feito na hora.",
+    "porcao": "400 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Suco de Maracujá",
+    "preco": 13.0,
+    "desc": "Natural, feito na hora.",
+    "porcao": "400 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Suco de Morango",
+    "preco": 13.0,
+    "desc": "Natural, feito na hora.",
+    "porcao": "400 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Suco Mix de Limões",
+    "preco": 13.0,
+    "desc": "Natural, feito na hora.",
+    "porcao": "400 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Suco de Abacaxi com Hortelã",
+    "preco": 13.0,
+    "desc": "Natural, feito na hora.",
+    "porcao": "400 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Suco de Melancia",
+    "preco": 13.0,
+    "desc": "Natural, feito na hora.",
+    "porcao": "400 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Suco de Caju",
+    "preco": 13.0,
+    "desc": "Natural, feito na hora.",
+    "porcao": "400 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Suco de Acerola",
+    "preco": 13.0,
+    "desc": "Natural, feito na hora.",
+    "porcao": "400 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Chá de Camomila no Bule",
+    "preco": 12.0,
+    "desc": "",
+    "porcao": "Bule",
+    "alcool": 0
+   },
+   {
+    "nome": "Chá de Hortelã no Bule",
+    "preco": 12.0,
+    "desc": "",
+    "porcao": "Bule",
+    "alcool": 0
+   },
+   {
+    "nome": "Chá de Erva-doce no Bule",
+    "preco": 12.0,
+    "desc": "",
+    "porcao": "Bule",
+    "alcool": 0
+   },
+   {
+    "nome": "Chá-preto no Bule",
+    "preco": 12.0,
+    "desc": "",
+    "porcao": "Bule",
+    "alcool": 0
+   },
+   {
+    "nome": "Coca-Cola",
+    "preco": 10.0,
+    "desc": "",
+    "porcao": "Lata 350 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Coca Zero",
+    "preco": 10.0,
+    "desc": "",
+    "porcao": "Lata 350 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Guaraná Antarctica",
+    "preco": 10.0,
+    "desc": "",
+    "porcao": "Lata 350 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Guaraná Antarctica Zero",
+    "preco": 10.0,
+    "desc": "",
+    "porcao": "Lata 350 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Água Tônica Antarctica",
+    "preco": 10.0,
+    "desc": "",
+    "porcao": "Lata 350 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Guaraná Antarctica",
+    "preco": 7.0,
+    "desc": "",
+    "porcao": "Garrafa de vidro 300 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Água sem gás",
+    "preco": 6.0,
+    "desc": "Garrafa.",
+    "porcao": "500 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Água com gás",
+    "preco": 8.0,
+    "desc": "Garrafa.",
+    "porcao": "500 ml",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Drinks da Casa",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Jubarte Gin & Tônica",
+    "preco": 40.0,
+    "desc": "Gin, curaçau blue, limão-siciliano, tônica e espuma cítrica.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Negroni Cold Brew",
+    "preco": 40.0,
+    "desc": "Gin, vermute, Campari e o cold brew da casa.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Passion Sour",
+    "preco": 35.0,
+    "desc": "Whisky scotch, maracujá, clara pasteurizada e pimenta-rosa.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Orange Carajillo",
+    "preco": 40.0,
+    "desc": "Licor 43, expresso e bitter de laranja.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Caférinha",
+    "preco": 40.0,
+    "desc": "Cachaça, limão-taiti, açúcar e shot de expresso frio.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Ilhacello",
+    "preco": 45.0,
+    "desc": "Limoncello, espumante brut, limão-siciliano, laranja e manjericão.",
+    "porcao": "",
+    "alcool": 1
+   }
+  ]
+ },
+ {
+  "nome": "Drinks Clássicos",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Aperol Spritz",
+    "preco": 40.0,
+    "desc": "Aperol, espumante brut, água com gás e laranja.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Negroni",
+    "preco": 40.0,
+    "desc": "Campari, vermute rosso e gin.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Gin Tônica",
+    "preco": 40.0,
+    "desc": "Gin London dry, tônica, limão e alecrim.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Fitzgerald",
+    "preco": 40.0,
+    "desc": "Gin, mix de limões, açúcar e bitter.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Macunaíma",
+    "preco": 35.0,
+    "desc": "Cachaça envelhecida, fernet, limão-taiti e açúcar.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Jorge Amado",
+    "preco": 40.0,
+    "desc": "Cachaça Cravo e Canela, maracujá, limão e açúcar.",
+    "porcao": "",
+    "alcool": 1
+   }
+  ]
+ },
+ {
+  "nome": "Caipirinhas",
+  "intro": "Com cachaça de alambique. Troque por vodka ou saquê sem custo.",
+  "itens": [
+   {
+    "nome": "Limão-Siciliano e Laranja",
+    "preco": 35.0,
+    "desc": "Com açúcar demerara.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Limão",
+    "preco": 35.0,
+    "desc": "",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Caju",
+    "preco": 35.0,
+    "desc": "",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Acerola",
+    "preco": 35.0,
+    "desc": "",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Maracujá & Mel",
+    "preco": 35.0,
+    "desc": "",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Abacaxi com Hortelã",
+    "preco": 35.0,
+    "desc": "",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Morango",
+    "preco": 40.0,
+    "desc": "",
+    "porcao": "",
+    "alcool": 1
+   }
+  ]
+ },
+ {
+  "nome": "Drinks sem Álcool",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Sunset Time",
+    "preco": 25.0,
+    "desc": "Suco de laranja, geleia de morango e expresso.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Hibiscus Tonic",
+    "preco": 18.0,
+    "desc": "Tônica, xarope de hibisco, limão e hortelã.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Chopp & Cerveja",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Chopp Brahma · 400 ml",
+    "preco": 12.0,
+    "desc": "No pôr do sol, chopp em dobro nos 15 minutos depois de o sol tocar a água.",
+    "porcao": "",
+    "alcool": 1
+   },
+   {
+    "nome": "Michelob Long Neck",
+    "preco": 16.0,
+    "desc": "",
+    "porcao": "330 ml",
+    "alcool": 1
+   },
+   {
+    "nome": "Corona Long Neck",
+    "preco": 16.0,
+    "desc": "",
+    "porcao": "330 ml",
+    "alcool": 1
+   },
+   {
+    "nome": "Stella Gold Long Neck",
+    "preco": 16.0,
+    "desc": "",
+    "porcao": "330 ml",
+    "alcool": 1
+   },
+   {
+    "nome": "Corona Cero Long Neck",
+    "preco": 16.0,
+    "desc": "Sem álcool.",
+    "porcao": "330 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Patagonia Amber Lager",
+    "preco": 35.0,
+    "desc": "",
+    "porcao": "740 ml",
+    "alcool": 1
+   },
+   {
+    "nome": "Colorado Ribeirão Lager",
+    "preco": 27.0,
+    "desc": "",
+    "porcao": "600 ml",
+    "alcool": 1
+   },
+   {
+    "nome": "Rota 55 Lager",
+    "preco": 32.0,
+    "desc": "",
+    "porcao": "500 ml",
+    "alcool": 1
+   },
+   {
+    "nome": "Rota 55 IPA",
+    "preco": 32.0,
+    "desc": "",
+    "porcao": "500 ml",
+    "alcool": 1
+   }
+  ]
+ },
+ {
+  "nome": "Pães na Chapa",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Pão na Chapa com Casquinha de Catupiry",
+    "preco": 10.0,
+    "desc": "Pão francês dourado na manteiga, com crosta tostada de Catupiry.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Pão na Chapa com Manteiga",
+    "preco": 7.0,
+    "desc": "Crocante por fora, macio por dentro.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Pão com Ovo e Queijo",
+    "preco": 17.0,
+    "desc": "Ovo de gema macia, queijo derretido e pimenta-do-reino.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Queijo Minas na Chapa",
+    "preco": 20.0,
+    "desc": "Minas frescal dourado com orégano e azeite, em pão crocante com tomate.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Sanduíches de Chapa",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Bauru Tradicional",
+    "preco": 29.0,
+    "desc": "Rosbife ou presunto, muçarela derretida, tomate fresco e picles de pepino.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Queijo Quente",
+    "preco": 18.0,
+    "desc": "Muçarela ou prato derretidos em pão selado na manteiga.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Misto Quente Clássico",
+    "preco": 19.0,
+    "desc": "Presunto e muçarela em pão de forma dourado na manteiga.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Mortadela na Chapa",
+    "preco": 25.0,
+    "desc": "Mortadela defumada dourada, com muçarela ou prato, em pão crocante.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Mexidos",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Avocado com Ovos Mexidos",
+    "preco": 36.0,
+    "desc": "Creme de avocado, ovos mexidos, bacon e duas fatias de pão.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Ovos Mexidos Cremosos",
+    "preco": 27.0,
+    "desc": "Preparados lentamente na manteiga, com ervas frescas. Acompanha duas fatias de pão.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Tapiocas & Crepiocas",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Tapioca Caprese com Queijo Minas",
+    "preco": 25.0,
+    "desc": "Minas frescal, tomate, manjericão e azeite extravirgem.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Tapioca de Muçarela, Presunto e Tomate",
+    "preco": 20.0,
+    "desc": "Muçarela derretida, presunto, tomate fresco e orégano.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Tapioca de Banana com Queijo Coalho",
+    "preco": 25.0,
+    "desc": "Banana dourada na manteiga, coalho grelhado e canela.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Toasts Artesanais",
+  "intro": "Pão de fermentação natural dourado na chapa.",
+  "itens": [
+   {
+    "nome": "Toast de Avocado & Ovo Perfeito",
+    "preco": 29.0,
+    "desc": "Avocado rústico com limão e coentro, ovo de gema mole e gergelim preto.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Toast de Cogumelos & Limão-Siciliano",
+    "preco": 30.0,
+    "desc": "Creme de ricota com raspas de limão, cogumelos no tomilho e parmesão.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Toast de Carpaccio & Parmesão",
+    "preco": 35.0,
+    "desc": "Carpaccio bovino, emulsão de Dijon com alcaparras, rúcula e parmesão.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Salgados Artesanais",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Coxinha de Frango com Catupiry",
+    "preco": 14.0,
+    "desc": "Massa de mandioquinha, frango desfiado e Catupiry.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Empada de Palmito com Alho-Poró",
+    "preco": 14.0,
+    "desc": "Massa amanteigada e quebradiça, creme de palmito e alho-poró.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Empada de Frango com Catupiry",
+    "preco": 13.0,
+    "desc": "Massa podre amanteigada e recheio cremoso.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Torta de Brócolis com Ricota",
+    "preco": 15.0,
+    "desc": "Massa leve e dourada, brócolis frescos e ricota temperada.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Coxinha de Cogumelos",
+    "preco": 15.0,
+    "desc": "Massa de abóbora levemente adocicada, cogumelos salteados.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Baguetes Artesanais",
+  "intro": "O carro-chefe da casa, em baguete selada na hora.",
+  "itens": [
+   {
+    "nome": "Filé Mignon ao Gorgonzola",
+    "preco": 49.0,
+    "desc": "Tiras de filé mignon seladas na chapa, creme aveludado de gorgonzola e tomate fresco. Também com molho de mostarda.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Pernil com Abacaxi Grelhado",
+    "preco": 39.0,
+    "desc": "Pernil assado lentamente, abacaxi caramelizado, maionese cítrica com Dijon, cebola roxa e rúcula.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Cogumelos com Búfala",
+    "preco": 40.0,
+    "desc": "Cogumelos salteados no alho e azeite trufado, muçarela de búfala ou cream cheese, nozes tostadas e folhas.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Cupim com Provolone",
+    "preco": 40.0,
+    "desc": "Cupim de cocção lenta desfiado, cebola caramelizada, provolone fundido e manteiga de alho.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Ciabattas Naturais",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Ciabatta Caprese com Pesto",
+    "preco": 30.0,
+    "desc": "Muçarela de búfala, tomate italiano com flor de sal, pesto de manjericão e rúcula baby.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Ciabatta de Frango com Ricota e Ervas",
+    "preco": 20.0,
+    "desc": "Frango desfiado em creme de ricota com limão-siciliano, cenoura e alface crocante.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Ciabatta Mediterrânea de Atum",
+    "preco": 29.0,
+    "desc": "Homus, atum sólido com cebola roxa e azeitonas pretas, pepino japonês e alfafa.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Ciabatta de Rosbife & Dijon",
+    "preco": 29.0,
+    "desc": "Rosbife de lagarto, mostarda Dijon com iogurte, cebola caramelizada e agrião.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Saladas",
+  "intro": "Acrescente proteína (200 g) logo abaixo.",
+  "itens": [
+   {
+    "nome": "Caesar Clássico",
+    "preco": 35.0,
+    "desc": "Alface-romana, frango grelhado, croutons na manteiga, parmesão maturado e molho Caesar.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Folhas ao Gorgonzola",
+    "preco": 35.0,
+    "desc": "Gorgonzola, lâminas de pera ou maçã, nozes tostadas e vinagrete de mel ou limão.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Tropical Clássica",
+    "preco": 35.0,
+    "desc": "Folhas, manga, frutas da estação, palmito, castanhas e tomate-cereja com molho cítrico.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Caprese no Bowl",
+    "preco": 35.0,
+    "desc": "Tomates frescos, búfala e manjericão com azeite e redução de aceto balsâmico.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Do Mar & Especiais",
+  "intro": "Porções para duas pessoas.",
+  "itens": [
+   {
+    "nome": "Burrata Caprese com Pão",
+    "preco": 85.0,
+    "desc": "Burrata fresca, tomate-cereja, pesto de manjericão, azeite e pão de fermentação natural.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Fish and Chips",
+    "preco": 75.0,
+    "desc": "Peixe branco em massa Orly, batata palito, molho tártaro e limão-taiti.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Carpaccio Bovino com Pão",
+    "preco": 69.0,
+    "desc": "Molho de Dijon, parmesão, alcaparras, rúcula baby e pão tostado.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Petiscos",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Provolone à Milanesa",
+    "preco": 69.0,
+    "desc": "Cubos dourados com molho de mostarda e melaço e maionese defumada de alho.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Cogumelos na Manteiga",
+    "preco": 65.0,
+    "desc": "Shimeji, shiitake e paris com tomilho, alho e cebolinha.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Couve-Flor Empanada ao Agridoce",
+    "preco": 35.0,
+    "desc": "Panko, gergelim torrado, cebolinha e molho agridoce.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Batata Frita",
+    "preco": 35.0,
+    "desc": "Palito, crocante e sequinha.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ },
+ {
+  "nome": "Doces & Sobremesas",
+  "intro": "",
+  "itens": [
+   {
+    "nome": "Banana Split individual",
+    "preco": 49.0,
+    "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
+    "porcao": "Serve 1 pessoa",
+    "alcool": 0
+   },
+   {
+    "nome": "Banana Split para 2",
+    "preco": 79.0,
+    "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
+    "porcao": "Serve 2 pessoas",
+    "alcool": 0
+   },
+   {
+    "nome": "Pudim de Leite Condensado",
+    "preco": 16.0,
+    "desc": "Liso, cremoso e com calda caramelizada brilhante.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Brownie com Frutas Vermelhas",
+    "preco": 25.0,
+    "desc": "Chocolate meio amargo, calda de frutas vermelhas e sorvete de baunilha.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Cocada Cremosa com Goiabada",
+    "preco": 19.0,
+    "desc": "Servida quente, com redução aveludada de goiabada cascão.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Cookie com Sorvete de Creme",
+    "preco": 25.0,
+    "desc": "Assado na hora com gotas de chocolate, servido morno.",
+    "porcao": "",
+    "alcool": 0
+   }
+  ]
+ }
+]
