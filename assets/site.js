@@ -2,7 +2,7 @@
    Para ligar a medição, preencha GTM_ID com o ID do contêiner (GTM-XXXXXXX).
    GA4, Google Ads e Pixel da Meta são configurados dentro do Tag Manager. */
 (function () {
-  var GTM_ID = 'GTM-5XKW7VC7';
+  var GTM_ID = 'GTM-T9NBSHQK';
   var CHAVE = 'vj_consent_v1';
 
   window.dataLayer = window.dataLayer || [];
