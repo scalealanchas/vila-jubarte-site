@@ -10,7 +10,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": ""
  },
  {
   "nome": "Cafés Quentes ☕",
@@ -72,7 +74,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Barista"
  },
  {
   "nome": "Cafés e Chás Gelados",
@@ -127,7 +131,9 @@
     "porcao": "200 ml",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Barista"
  },
  {
   "nome": "Outras Bebidas",
@@ -273,7 +279,9 @@
     "porcao": "500 ml",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Barista"
  },
  {
   "nome": "Drinks da Casa",
@@ -321,7 +329,9 @@
     "porcao": "",
     "alcool": 1
    }
-  ]
+  ],
+  "momento": "noite",
+  "estacao": "Bar"
  },
  {
   "nome": "Drinks Clássicos",
@@ -369,7 +379,9 @@
     "porcao": "",
     "alcool": 1
    }
-  ]
+  ],
+  "momento": "noite",
+  "estacao": "Bar"
  },
  {
   "nome": "Caipirinhas",
@@ -424,7 +436,9 @@
     "porcao": "",
     "alcool": 1
    }
-  ]
+  ],
+  "momento": "noite",
+  "estacao": "Bar"
  },
  {
   "nome": "Drinks sem Álcool",
@@ -444,7 +458,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "noite",
+  "estacao": "Bar"
  },
  {
   "nome": "Chopp & Cerveja",
@@ -513,7 +529,9 @@
     "porcao": "500 ml",
     "alcool": 1
    }
-  ]
+  ],
+  "momento": "noite",
+  "estacao": "Bar"
  },
  {
   "nome": "Pães na Chapa",
@@ -547,7 +565,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Sanduíches de Chapa",
@@ -581,7 +601,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Mexidos",
@@ -601,7 +623,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Tapiocas & Crepiocas",
@@ -628,7 +652,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Toasts Artesanais",
@@ -655,7 +681,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Salgados Artesanais",
@@ -696,7 +724,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "manha",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Baguetes Artesanais",
@@ -730,7 +760,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "tarde",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Ciabattas Naturais",
@@ -764,7 +796,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "tarde",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Saladas",
@@ -798,7 +832,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "tarde",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Do Mar & Especiais",
@@ -825,7 +861,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "noite",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Petiscos",
@@ -859,7 +897,9 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "noite",
+  "estacao": "Cozinha"
  },
  {
   "nome": "Doces & Sobremesas",
@@ -907,6 +947,8 @@
     "porcao": "",
     "alcool": 0
    }
-  ]
+  ],
+  "momento": "tarde",
+  "estacao": "Cozinha"
  }
 ]
