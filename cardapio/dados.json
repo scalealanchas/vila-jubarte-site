@@ -502,13 +502,6 @@
     "alcool": 1
    },
    {
-    "nome": "Colorado Ribeirão Lager",
-    "preco": 27.0,
-    "desc": "",
-    "porcao": "600 ml",
-    "alcool": 1
-   },
-   {
     "nome": "Rota 55 Lager",
     "preco": 32.0,
     "desc": "",
@@ -728,7 +721,7 @@
    {
     "nome": "Filé Mignon ao Gorgonzola",
     "preco": 49.0,
-    "desc": "Tiras de filé mignon seladas na chapa, creme aveludado de gorgonzola e tomate fresco. Também com molho de mostarda.",
+    "desc": "Tiras de filé mignon seladas na chapa, creme aveludado de gorgonzola, tomate fresco e rúcula. Também com molho de mostarda.",
     "porcao": "",
     "alcool": 0
    },
@@ -898,20 +891,6 @@
   "nome": "Doces & Sobremesas",
   "intro": "",
   "itens": [
-   {
-    "nome": "Banana Split individual",
-    "preco": 49.0,
-    "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
-    "porcao": "Serve 1 pessoa",
-    "alcool": 0
-   },
-   {
-    "nome": "Banana Split para 2",
-    "preco": 79.0,
-    "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
-    "porcao": "Serve 2 pessoas",
-    "alcool": 0
-   },
    {
     "nome": "Pudim de Leite Condensado",
     "preco": 16.0,
