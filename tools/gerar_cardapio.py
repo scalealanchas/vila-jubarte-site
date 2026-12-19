@@ -143,12 +143,11 @@ PAGINA = """<!DOCTYPE html>
 <link rel="icon" href="/img/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-<script src="/assets/site.js?v=3"></script>
+<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/assets/site.js?v=3" defer></script>
 <script type="application/ld+json">{schema}</script>
 <style>
+@font-face{{font-family:Archivo;src:url(/assets/archivo.woff2) format("woff2");font-weight:400 800;font-stretch:100% 108%;font-display:swap}}
 :root{{--pedra:#EEF1F4;--marinho:#123258;--abismo:#0B1E36;--sub:#44566C;--linha:#DDE3EA}}
 *{{box-sizing:border-box;min-width:0}}
 html{{scroll-behavior:smooth;scroll-padding-top:128px}}
@@ -187,7 +186,7 @@ footer a{{color:#fff}}
 </head>
 <body>
 <header>
-  <div class="top"><a href="/" aria-label="Vila Jubarte, início"><img src="/img/logo.png" alt="Vila Jubarte" width="67" height="40"></a><a class="btn" data-ev="como_chegar" data-local="cardapio" href="/#onde">Como chegar</a></div>
+  <div class="top"><a href="/" aria-label="Vila Jubarte, início"><img src="/img/logo-cardapio.webp" alt="Vila Jubarte" width="67" height="40"></a><a class="btn" data-ev="como_chegar" data-local="cardapio" href="/#onde">Como chegar</a></div>
   <nav aria-label="Seções do cardápio">{nav}</nav>
 </header>
 <main>
