@@ -5,7 +5,7 @@
   "itens": [
    {
     "nome": "Buffet de café da manhã",
-    "preco": 55.0,
+    "preco": 49.9,
     "desc": "Por pessoa",
     "porcao": "",
     "alcool": 0
@@ -238,10 +238,31 @@
     "alcool": 0
    },
    {
+    "nome": "Guaraná Antarctica",
+    "preco": 10.0,
+    "desc": "",
+    "porcao": "Lata 350 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Guaraná Antarctica Zero",
+    "preco": 10.0,
+    "desc": "",
+    "porcao": "Lata 350 ml",
+    "alcool": 0
+   },
+   {
     "nome": "Água Tônica Antarctica",
     "preco": 10.0,
     "desc": "",
     "porcao": "Lata 350 ml",
+    "alcool": 0
+   },
+   {
+    "nome": "Guaraná Antarctica",
+    "preco": 7.0,
+    "desc": "",
+    "porcao": "Garrafa de vidro 300 ml",
     "alcool": 0
    },
    {
@@ -451,6 +472,27 @@
     "desc": "",
     "porcao": "330 ml",
     "alcool": 1
+   },
+   {
+    "nome": "Corona Long Neck",
+    "preco": 16.0,
+    "desc": "",
+    "porcao": "330 ml",
+    "alcool": 1
+   },
+   {
+    "nome": "Stella Gold Long Neck",
+    "preco": 16.0,
+    "desc": "",
+    "porcao": "330 ml",
+    "alcool": 1
+   },
+   {
+    "nome": "Corona Cero Long Neck",
+    "preco": 16.0,
+    "desc": "Sem álcool.",
+    "porcao": "330 ml",
+    "alcool": 0
    },
    {
     "nome": "Patagonia Amber Lager",
