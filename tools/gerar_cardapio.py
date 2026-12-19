@@ -37,7 +37,8 @@ def baixar():
                 "alcool": 1 if i.get("alcool") else 0,
             })
         if itens:
-            secoes.append({"nome": s.get("nome") or "", "intro": s.get("intro") or "", "itens": itens})
+            secoes.append({"nome": s.get("nome") or "", "intro": s.get("intro") or "", "itens": itens,
+                           "momento": s.get("momento") or "", "estacao": s.get("estacao") or ""})
     if not secoes:
         raise ValueError("cardápio vazio")
     return secoes
@@ -67,6 +68,20 @@ def limpa(t):
     return "".join(c for c in t if ord(c) < 0x2600).strip()
 
 
+MANHA_NOMES = ("café da manhã", "cafés", "café ", "pães", "sanduíches de chapa", "mexido", "ovos", "croque",
+               "tapioca", "crepioca", "waffle", "toast", "salgado", "suco", "chás")
+
+
+def da_manha(s):
+    """Seção que vai para o topo antes do meio-dia: buffet, cafés e comidas da manhã."""
+    nome = limpa(s["nome"]).lower() + " "
+    if s.get("estacao") == "Bar":
+        return False
+    if s.get("estacao") == "Barista" or s.get("momento") == "manha":
+        return True
+    return any(n in nome for n in MANHA_NOMES)
+
+
 def gerar(secoes):
     schema = {
         "@context": "https://schema.org",
@@ -85,7 +100,7 @@ def gerar(secoes):
             } for i in s["itens"]],
         } for s in secoes],
     }
-    nav = "".join(f'<a href="#{slug(limpa(s["nome"]))}">{html.escape(limpa(s["nome"]))}</a>' for s in secoes)
+    nav = "".join(f'<a href="#{slug(limpa(s["nome"]))}"{" data-manha" if da_manha(s) else ""}>{html.escape(limpa(s["nome"]))}</a>' for s in secoes)
     blocos = []
     for s in secoes:
         nome = limpa(s["nome"])
@@ -101,7 +116,7 @@ def gerar(secoes):
                 )
             )
         intro = f'<p class="intro">{html.escape(s["intro"])}</p>' if s["intro"] else ""
-        blocos.append(f'<section id="{slug(nome)}"><h2>{html.escape(nome)}</h2>{intro}<ul>{"".join(itens)}</ul></section>')
+        blocos.append(f'<section id="{slug(nome)}"{" data-manha" if da_manha(s) else ""}><h2>{html.escape(nome)}</h2>{intro}<ul>{"".join(itens)}</ul></section>')
     tem_alcool = any(i["alcool"] for s in secoes for i in s["itens"])
     return PAGINA.format(
         schema=json.dumps(schema, ensure_ascii=False, separators=(",", ":")),
@@ -184,6 +199,19 @@ footer a{{color:#fff}}
 </main>
 <footer>Vila Jubarte · Av. Princesa Isabel, 683 – Perequê, Ilhabela – SP · <a href="/">Início</a> · <a href="/privacidade/">Privacidade</a></footer>
 <a class="zap" data-ev="whatsapp" data-local="flutuante" href="https://wa.me/5512997064975?text=Ol%C3%A1%2C%20Vila%20Jubarte!" rel="noopener" aria-label="Falar com a Vila Jubarte no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.3-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+// Antes do meio-dia (horário de Ilhabela) as seções do café da manhã sobem para o topo; depois, a ordem normal do sistema.
+(function(){{
+  try{{var h=+new Intl.DateTimeFormat("en-US",{{timeZone:"America/Sao_Paulo",hour:"numeric",hourCycle:"h23"}}).format(new Date());}}catch(e){{var h=new Date().getHours();}}
+  if(h>=12)return;
+  [["main","section"],["nav","a"]].forEach(function(p){{
+    var box=document.querySelector(p[0]);if(!box)return;
+    var manha=[].slice.call(box.querySelectorAll(p[1]+"[data-manha]"));if(!manha.length)return;
+    var resto=box.querySelector(p[1]+":not([data-manha])");if(!resto)return;
+    manha.forEach(function(el){{resto.parentNode.insertBefore(el,resto);}});
+  }});
+}})();
+</script>
 </body>
 </html>
 """
