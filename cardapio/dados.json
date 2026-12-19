@@ -238,31 +238,10 @@
     "alcool": 0
    },
    {
-    "nome": "Guaraná Antarctica",
-    "preco": 10.0,
-    "desc": "",
-    "porcao": "Lata 350 ml",
-    "alcool": 0
-   },
-   {
-    "nome": "Guaraná Antarctica Zero",
-    "preco": 10.0,
-    "desc": "",
-    "porcao": "Lata 350 ml",
-    "alcool": 0
-   },
-   {
     "nome": "Água Tônica Antarctica",
     "preco": 10.0,
     "desc": "",
     "porcao": "Lata 350 ml",
-    "alcool": 0
-   },
-   {
-    "nome": "Guaraná Antarctica",
-    "preco": 7.0,
-    "desc": "",
-    "porcao": "Garrafa de vidro 300 ml",
     "alcool": 0
    },
    {
@@ -467,39 +446,11 @@
   "intro": "",
   "itens": [
    {
-    "nome": "Chopp Brahma · 400 ml",
-    "preco": 12.0,
-    "desc": "No pôr do sol, chopp em dobro nos 15 minutos depois de o sol tocar a água.",
-    "porcao": "",
-    "alcool": 1
-   },
-   {
     "nome": "Michelob Long Neck",
     "preco": 16.0,
     "desc": "",
     "porcao": "330 ml",
     "alcool": 1
-   },
-   {
-    "nome": "Corona Long Neck",
-    "preco": 16.0,
-    "desc": "",
-    "porcao": "330 ml",
-    "alcool": 1
-   },
-   {
-    "nome": "Stella Gold Long Neck",
-    "preco": 16.0,
-    "desc": "",
-    "porcao": "330 ml",
-    "alcool": 1
-   },
-   {
-    "nome": "Corona Cero Long Neck",
-    "preco": 16.0,
-    "desc": "Sem álcool.",
-    "porcao": "330 ml",
-    "alcool": 0
    },
    {
     "nome": "Patagonia Amber Lager",
