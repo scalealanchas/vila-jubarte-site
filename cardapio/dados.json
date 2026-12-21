@@ -435,6 +435,13 @@
     "desc": "",
     "porcao": "",
     "alcool": 1
+   },
+   {
+    "nome": "Troca por vodka ou saquê",
+    "preco": 0.0,
+    "desc": "Na caipirinha, no lugar da cachaça.",
+    "porcao": "",
+    "alcool": 1
    }
   ],
   "momento": "noite",
