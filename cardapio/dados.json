@@ -899,6 +899,20 @@
   "intro": "",
   "itens": [
    {
+    "nome": "Banana Split individual",
+    "preco": 49.0,
+    "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Banana Split para 2",
+    "preco": 79.0,
+    "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
     "nome": "Pudim de Leite Condensado",
     "preco": 16.0,
     "desc": "Liso, cremoso e com calda caramelizada brilhante.",
