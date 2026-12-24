@@ -5,7 +5,7 @@
   "itens": [
    {
     "nome": "Buffet de café da manhã",
-    "preco": 45.0,
+    "preco": 49.9,
     "desc": "Por pessoa",
     "porcao": "",
     "alcool": 0
@@ -683,6 +683,13 @@
   "intro": "",
   "itens": [
    {
+    "nome": "Coxinha de Frango com Catupiry",
+    "preco": 14.0,
+    "desc": "Massa de mandioquinha, frango desfiado e Catupiry.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
     "nome": "Empada de Palmito com Alho-Poró",
     "preco": 14.0,
     "desc": "Massa amanteigada e quebradiça, creme de palmito e alho-poró.",
@@ -700,6 +707,13 @@
     "nome": "Torta de Brócolis com Ricota",
     "preco": 15.0,
     "desc": "Massa leve e dourada, brócolis frescos e ricota temperada.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Coxinha de Cogumelos",
+    "preco": 15.0,
+    "desc": "Massa de abóbora levemente adocicada, cogumelos salteados.",
     "porcao": "",
     "alcool": 0
    }
@@ -884,6 +898,20 @@
   "nome": "Doces & Sobremesas",
   "intro": "",
   "itens": [
+   {
+    "nome": "Banana Split individual",
+    "preco": 49.0,
+    "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
+    "nome": "Banana Split para 2",
+    "preco": 79.0,
+    "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
+    "porcao": "",
+    "alcool": 0
+   },
    {
     "nome": "Pudim de Leite Condensado",
     "preco": 16.0,
