@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gera /cardapio/index.html a partir do cardápio público do sistema da Vila Jubarte.
 
-Fonte: https://vilajubarte.v.frappe.cloud/api/method/vila_jubarte.api.publico.cardapio
+Fonte: https://vilajubarte-new.v.frappe.cloud/api/method/vila_jubarte.api.publico.cardapio
 (o mesmo cardápio do QR das mesas). Roda todo dia pelo GitHub Actions; se a API
 falhar, mantém a última versão salva em cardapio/dados.json.
 """
@@ -12,7 +12,7 @@ import sys
 import urllib.request
 from datetime import date
 
-API = "https://vilajubarte.v.frappe.cloud/api/method/vila_jubarte.api.publico.cardapio"
+API = "https://vilajubarte-new.v.frappe.cloud/api/method/vila_jubarte.api.publico.cardapio"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DADOS = os.path.join(RAIZ, "cardapio", "dados.json")
 SAIDA = os.path.join(RAIZ, "cardapio", "index.html")

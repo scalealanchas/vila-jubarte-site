@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardápio | Vila Jubarte</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/img/icon-192.png" type="image/png">
+<script>
+// QR das comandas: /c/#CODIGO leva para o cardápio de pedido no sistema em uso.
+// Se o sistema mudar de servidor, troque SÓ esta linha: os QR impressos continuam valendo.
+var SISTEMA = "https://vilajubarte-new.v.frappe.cloud";
+function abrir() {
+  var c = location.hash.slice(1);
+  if (/^[0-9a-f]{10}$/.test(c)) location.replace(SISTEMA + "/cardapio/" + c);
+}
+abrir();
+addEventListener("hashchange", abrir);
+</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fff;color:#0B1E36;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
+main{padding:24px}
+img{height:64px;width:auto}
+a{display:inline-block;margin-top:16px;padding:12px 24px;border-radius:999px;background:#123258;color:#fff;text-decoration:none;font-weight:600}
+</style>
+</head>
+<body><main><img src="/img/logo.png" alt="Vila Jubarte"><p>Abrindo o cardápio…</p><a href="/cardapio/">Ver o cardápio</a></main></body>
+</html>
