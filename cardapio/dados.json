@@ -877,6 +877,27 @@
     "alcool": 0
    },
    {
+    "nome": "Porção de Camarão Sete-Barbas",
+    "preco": 90.0,
+    "desc": "400 g de camarão sete-barbas. Acompanha uma ciabatta cortada.",
+    "porcao": "400 g",
+    "alcool": 0
+   },
+   {
+    "nome": "Porção de Filé Mignon ao Gorgonzola",
+    "preco": 95.0,
+    "desc": "360 g de filé mignon com molho de gorgonzola à parte. Acompanha uma ciabatta cortada.",
+    "porcao": "360 g",
+    "alcool": 0
+   },
+   {
+    "nome": "Pão Ciabatta à Parte",
+    "preco": 10.0,
+    "desc": "Uma ciabatta cortada.",
+    "porcao": "",
+    "alcool": 0
+   },
+   {
     "nome": "Couve-Flor Empanada ao Agridoce",
     "preco": 35.0,
     "desc": "Panko, gergelim torrado, cebolinha e molho agridoce.",
