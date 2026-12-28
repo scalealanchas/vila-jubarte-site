@@ -192,7 +192,7 @@ footer a{{color:#fff}}
 </header>
 <main>
   <h1>Cardápio</h1>
-  <p class="lead">Av. Princesa Isabel, 683 – Perequê, Ilhabela · das 7h às 21h, fechado às terças · buffet de café da manhã das 7h às 11h.</p>
+  <p class="lead">Av. Princesa Isabel, 683 – Perequê, Ilhabela · das 7h às 21h, fechado às terças · buffet de café da manhã das 7h às 10h30.</p>
   {blocos}
   {aviso}
   <p class="atual">Preços em reais. Pode haver variação de itens conforme o dia.</p>
