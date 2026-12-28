@@ -704,13 +704,6 @@
     "alcool": 0
    },
    {
-    "nome": "Torta de Brócolis com Ricota",
-    "preco": 15.0,
-    "desc": "Massa leve e dourada, brócolis frescos e ricota temperada.",
-    "porcao": "",
-    "alcool": 0
-   },
-   {
     "nome": "Coxinha de Cogumelos",
     "preco": 15.0,
     "desc": "Massa de abóbora levemente adocicada, cogumelos salteados.",
