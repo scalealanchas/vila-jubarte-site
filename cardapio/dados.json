@@ -8,7 +8,8 @@
     "preco": 45.0,
     "desc": "Por pessoa",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/buffet-de-cafe-da-manha.jpg?v=33702479"
    }
   ],
   "momento": "manha",
@@ -23,56 +24,64 @@
     "preco": 7.0,
     "desc": "",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Expresso duplo",
     "preco": 10.0,
     "desc": "",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Café com leite",
     "preco": 9.0,
     "desc": "Coado, com leite quente.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Coado no filtro",
     "preco": 12.0,
     "desc": "Na jarrinha de vidro, com xícara.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Coado para dois",
     "preco": 20.0,
     "desc": "Jarra no filtro e duas xícaras.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Latte",
     "preco": 15.0,
     "desc": "Leite integral ou de aveia.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/latte-300-ml.jpg?v=e932a88b"
    },
    {
     "nome": "Cappuccino",
     "preco": 19.0,
     "desc": "Espuma alta e cacau por cima.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/cappuccino-180-ml.jpg?v=cd5dcf3d"
    },
    {
     "nome": "Cappuccino com Avelã e Chantilly",
     "preco": 24.0,
     "desc": "Cappuccino com creme de avelã e chantilly.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/cappuccino-com-avela-e-chantilly.jpg?v=c8efa190"
    }
   ],
   "momento": "manha",
@@ -87,49 +96,56 @@
     "preco": 16.0,
     "desc": "Creme de café solúvel batido no leite. Contém açúcar.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Aerocano",
     "preco": 14.0,
     "desc": "Expresso duplo vaporizado, servido com gelo.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Frapê",
     "preco": 25.0,
     "desc": "Café batido com sorvete.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Matcha Latte",
     "preco": 22.0,
     "desc": "Matcha com leite e gelo, com menta ou geleia de morango.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/matcha-latte-gelado.jpg?v=d4b610a3"
    },
    {
     "nome": "Milkshake · 300 ml",
     "preco": 25.0,
     "desc": "Chocolate, Ovomaltine, doce de leite ou cappuccino.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/milkshake-300-ml.jpg?v=0c67490e"
    },
    {
     "nome": "Chá Gelado de Hibisco com Gengibre",
     "preco": 12.0,
     "desc": "",
     "porcao": "200 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Chá Gelado de Mate com Limão",
     "preco": 12.0,
     "desc": "",
     "porcao": "200 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "manha",
@@ -144,140 +160,160 @@
     "preco": 13.0,
     "desc": "Natural, feito na hora.",
     "porcao": "400 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/suco-laranja-400-ml.jpg?v=730c0a63"
    },
    {
     "nome": "Suco de Maracujá",
     "preco": 13.0,
     "desc": "Natural, feito na hora.",
     "porcao": "400 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/suco-maracuja-400-ml.jpg?v=0771832a"
    },
    {
     "nome": "Suco de Morango",
     "preco": 13.0,
     "desc": "Natural, feito na hora.",
     "porcao": "400 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/suco-morango-400-ml.jpg?v=ca411119"
    },
    {
     "nome": "Suco Mix de Limões",
     "preco": 13.0,
     "desc": "Natural, feito na hora.",
     "porcao": "400 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Suco de Abacaxi com Hortelã",
     "preco": 13.0,
     "desc": "Natural, feito na hora.",
     "porcao": "400 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/suco-abacaxi-com-hortela-400-ml.jpg?v=f897cf4c"
    },
    {
     "nome": "Suco de Melancia",
     "preco": 13.0,
     "desc": "Natural, feito na hora.",
     "porcao": "400 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/suco-melancia-400-ml.jpg?v=a9677aa7"
    },
    {
     "nome": "Suco de Caju",
     "preco": 13.0,
     "desc": "Natural, feito na hora.",
     "porcao": "400 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/suco-caju-400-ml.jpg?v=d74f1977"
    },
    {
     "nome": "Suco de Acerola",
     "preco": 13.0,
     "desc": "Natural, feito na hora.",
     "porcao": "400 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/suco-acerola-400-ml.jpg?v=e1a1b734"
    },
    {
     "nome": "Chá de Camomila no Bule",
     "preco": 12.0,
     "desc": "",
     "porcao": "Bule",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Chá de Hortelã no Bule",
     "preco": 12.0,
     "desc": "",
     "porcao": "Bule",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Chá de Erva-doce no Bule",
     "preco": 12.0,
     "desc": "",
     "porcao": "Bule",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Chá-preto no Bule",
     "preco": 12.0,
     "desc": "",
     "porcao": "Bule",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Coca-Cola",
     "preco": 10.0,
     "desc": "",
     "porcao": "Lata 350 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Coca Zero",
     "preco": 10.0,
     "desc": "",
     "porcao": "Lata 350 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Guaraná Antarctica",
     "preco": 10.0,
     "desc": "",
     "porcao": "Lata 350 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Guaraná Antarctica Zero",
     "preco": 10.0,
     "desc": "",
     "porcao": "Lata 350 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Água Tônica Antarctica",
     "preco": 10.0,
     "desc": "",
     "porcao": "Lata 350 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Guaraná Antarctica",
     "preco": 7.0,
     "desc": "",
     "porcao": "Garrafa de vidro 300 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Água sem gás",
     "preco": 6.0,
     "desc": "Garrafa.",
     "porcao": "500 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Água com gás",
     "preco": 8.0,
     "desc": "Garrafa.",
     "porcao": "500 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "manha",
@@ -292,42 +328,48 @@
     "preco": 40.0,
     "desc": "Gin, curaçau blue, limão-siciliano, tônica e espuma cítrica.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/jubarte-gin-tonica.jpg?v=39d0b176"
    },
    {
     "nome": "Negroni Cold Brew",
     "preco": 40.0,
     "desc": "Gin, vermute, Campari e o cold brew da casa.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Passion Sour",
     "preco": 35.0,
     "desc": "Whisky scotch, maracujá, clara pasteurizada e pimenta-rosa.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/passion-sour.jpg?v=548bc2ce"
    },
    {
     "nome": "Orange Carajillo",
     "preco": 40.0,
     "desc": "Licor 43, expresso e bitter de laranja.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Caférinha",
     "preco": 40.0,
     "desc": "Cachaça, limão-taiti, açúcar e shot de expresso frio.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/caferinha.jpg?v=b9bf7035"
    },
    {
     "nome": "Ilhacello",
     "preco": 45.0,
     "desc": "Limoncello, espumante brut, limão-siciliano, laranja e manjericão.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/ilhacello.jpg?v=0e72208e"
    }
   ],
   "momento": "noite",
@@ -342,42 +384,48 @@
     "preco": 40.0,
     "desc": "Aperol, espumante brut, água com gás e laranja.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/aperol-spritz.jpg?v=4fc54dc7"
    },
    {
     "nome": "Negroni",
     "preco": 40.0,
     "desc": "Campari, vermute rosso e gin.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/negroni.jpg?v=d6747739"
    },
    {
     "nome": "Gin Tônica",
     "preco": 40.0,
     "desc": "Gin London dry, tônica, limão e alecrim.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Fitzgerald",
     "preco": 40.0,
     "desc": "Gin, mix de limões, açúcar e bitter.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Macunaíma",
     "preco": 35.0,
     "desc": "Cachaça envelhecida, fernet, limão-taiti e açúcar.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Jorge Amado",
     "preco": 40.0,
     "desc": "Cachaça Cravo e Canela, maracujá, limão e açúcar.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/jorge-amado.jpg?v=208fce57"
    }
   ],
   "momento": "noite",
@@ -392,56 +440,64 @@
     "preco": 35.0,
     "desc": "Com açúcar demerara.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Limão",
     "preco": 35.0,
     "desc": "",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/caipirinha-de-limao.jpg?v=973738b6"
    },
    {
     "nome": "Caju",
     "preco": 35.0,
     "desc": "",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Acerola",
     "preco": 35.0,
     "desc": "",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Maracujá & Mel",
     "preco": 35.0,
     "desc": "",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Abacaxi com Hortelã",
     "preco": 35.0,
     "desc": "",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Morango",
     "preco": 40.0,
     "desc": "",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Troca por vodka ou saquê",
     "preco": 0.0,
     "desc": "Na caipirinha, no lugar da cachaça.",
     "porcao": "",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    }
   ],
   "momento": "noite",
@@ -456,14 +512,16 @@
     "preco": 25.0,
     "desc": "Suco de laranja, geleia de morango e expresso.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/sunset-time.jpg?v=e0e0bd91"
    },
    {
     "nome": "Hibiscus Tonic",
     "preco": 18.0,
     "desc": "Tônica, xarope de hibisco, limão e hortelã.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/hibiscus-tonic.jpg?v=afa87722"
    }
   ],
   "momento": "noite",
@@ -478,49 +536,56 @@
     "preco": 16.0,
     "desc": "",
     "porcao": "330 ml",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/long-neck-michelob.jpg?v=eaef0587"
    },
    {
     "nome": "Corona Long Neck",
     "preco": 16.0,
     "desc": "",
     "porcao": "330 ml",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Stella Gold Long Neck",
     "preco": 16.0,
     "desc": "",
     "porcao": "330 ml",
-    "alcool": 1
+    "alcool": 1,
+    "foto": ""
    },
    {
     "nome": "Corona Cero Long Neck",
     "preco": 16.0,
     "desc": "Sem álcool.",
     "porcao": "330 ml",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Patagonia Amber Lager",
     "preco": 35.0,
     "desc": "",
     "porcao": "740 ml",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/patagonia-amber-lager.jpg?v=96b3c4ab"
    },
    {
     "nome": "Rota 55 Lager",
     "preco": 32.0,
     "desc": "",
     "porcao": "500 ml",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/rota-55-lager.jpg?v=8aba5de8"
    },
    {
     "nome": "Rota 55 IPA",
     "preco": 32.0,
     "desc": "",
     "porcao": "500 ml",
-    "alcool": 1
+    "alcool": 1,
+    "foto": "/cardapio/fotos/rota-55-ipa.jpg?v=174fd48d"
    }
   ],
   "momento": "noite",
@@ -535,28 +600,32 @@
     "preco": 10.0,
     "desc": "Pão francês dourado na manteiga, com crosta tostada de Catupiry.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/pao-na-chapa-com-casquinha-de-catupiry.jpg?v=c34bfdd8"
    },
    {
     "nome": "Pão na Chapa com Manteiga",
     "preco": 7.0,
     "desc": "Crocante por fora, macio por dentro.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Pão com Ovo e Queijo",
     "preco": 17.0,
     "desc": "Ovo de gema macia, queijo derretido e pimenta-do-reino.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Queijo Minas na Chapa",
     "preco": 20.0,
     "desc": "Minas frescal dourado com orégano e azeite, em pão crocante com tomate.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "manha",
@@ -571,28 +640,32 @@
     "preco": 29.0,
     "desc": "Rosbife ou presunto, muçarela derretida, tomate fresco e picles de pepino.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Queijo Quente",
     "preco": 18.0,
     "desc": "Muçarela ou prato derretidos em pão selado na manteiga.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Misto Quente Clássico",
     "preco": 19.0,
     "desc": "Presunto e muçarela em pão de forma dourado na manteiga.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Mortadela na Chapa",
     "preco": 25.0,
     "desc": "Mortadela defumada dourada, com muçarela ou prato, em pão crocante.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "manha",
@@ -607,14 +680,16 @@
     "preco": 36.0,
     "desc": "Creme de avocado, ovos mexidos, bacon e duas fatias de pão.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Ovos Mexidos Cremosos",
     "preco": 27.0,
     "desc": "Preparados lentamente na manteiga, com ervas frescas. Acompanha duas fatias de pão.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "manha",
@@ -629,21 +704,24 @@
     "preco": 25.0,
     "desc": "Minas frescal, tomate, manjericão e azeite extravirgem.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Tapioca de Muçarela, Presunto e Tomate",
     "preco": 20.0,
     "desc": "Muçarela derretida, presunto, tomate fresco e orégano.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Tapioca de Banana com Queijo Coalho",
     "preco": 25.0,
     "desc": "Banana dourada na manteiga, coalho grelhado e canela.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "manha",
@@ -658,21 +736,24 @@
     "preco": 29.0,
     "desc": "Avocado rústico com limão e coentro, ovo de gema mole e gergelim preto.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Toast de Cogumelos & Limão-Siciliano",
     "preco": 30.0,
     "desc": "Creme de ricota com raspas de limão, cogumelos no tomilho e parmesão.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Toast de Carpaccio & Parmesão",
     "preco": 35.0,
     "desc": "Carpaccio bovino, emulsão de Dijon com alcaparras, rúcula e parmesão.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "manha",
@@ -687,28 +768,32 @@
     "preco": 14.0,
     "desc": "Massa de mandioquinha, frango desfiado e Catupiry.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/coxinha-de-frango-com-catupiry.jpg?v=0c118d69"
    },
    {
     "nome": "Empada de Palmito com Alho-Poró",
     "preco": 14.0,
     "desc": "Massa amanteigada e quebradiça, creme de palmito e alho-poró.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Empada de Frango com Catupiry",
     "preco": 13.0,
     "desc": "Massa podre amanteigada e recheio cremoso.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Coxinha de Cogumelos",
     "preco": 15.0,
     "desc": "Massa de abóbora levemente adocicada, cogumelos salteados.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/coxinha-de-cogumelos.jpg?v=6da8b8b8"
    }
   ],
   "momento": "manha",
@@ -723,28 +808,32 @@
     "preco": 49.0,
     "desc": "Tiras de filé mignon seladas na chapa, creme aveludado de gorgonzola, tomate fresco e rúcula. Também com molho de mostarda.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Pernil com Abacaxi Grelhado",
     "preco": 39.0,
     "desc": "Pernil assado lentamente, abacaxi caramelizado, maionese cítrica com Dijon, cebola roxa e rúcula.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/baguete-pernil-com-abacaxi.jpg?v=ff9f0dbe"
    },
    {
     "nome": "Cogumelos com Búfala",
     "preco": 40.0,
     "desc": "Cogumelos salteados no alho e azeite trufado, muçarela de búfala ou cream cheese, nozes tostadas e folhas.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/baguete-cogumelos-ao-brie.jpg?v=09ab41cd"
    },
    {
     "nome": "Cupim com Provolone",
     "preco": 40.0,
     "desc": "Cupim de cocção lenta desfiado, cebola caramelizada, provolone fundido e manteiga de alho.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/baguete-cupim-com-provolone.jpg?v=45c8436a"
    }
   ],
   "momento": "tarde",
@@ -759,28 +848,32 @@
     "preco": 30.0,
     "desc": "Muçarela de búfala, tomate italiano com flor de sal, pesto de manjericão e rúcula baby.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Ciabatta de Frango com Ricota e Ervas",
     "preco": 20.0,
     "desc": "Frango desfiado em creme de ricota com limão-siciliano, cenoura e alface crocante.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Ciabatta Mediterrânea de Atum",
     "preco": 29.0,
     "desc": "Homus, atum sólido com cebola roxa e azeitonas pretas, pepino japonês e alfafa.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Ciabatta de Rosbife & Dijon",
     "preco": 29.0,
     "desc": "Rosbife de lagarto, mostarda Dijon com iogurte, cebola caramelizada e agrião.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "tarde",
@@ -795,28 +888,32 @@
     "preco": 35.0,
     "desc": "Alface-romana, frango grelhado, croutons na manteiga, parmesão maturado e molho Caesar.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Folhas ao Gorgonzola",
     "preco": 35.0,
     "desc": "Gorgonzola, lâminas de pera ou maçã, nozes tostadas e vinagrete de mel ou limão.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/bowl-folhas-ao-gorgonzola.jpg?v=23f790af"
    },
    {
     "nome": "Tropical Clássica",
     "preco": 35.0,
     "desc": "Folhas, manga, frutas da estação, palmito, castanhas e tomate-cereja com molho cítrico.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/bowl-tropical-classica.jpg?v=c402e17b"
    },
    {
     "nome": "Caprese no Bowl",
     "preco": 35.0,
     "desc": "Tomates frescos, búfala e manjericão com azeite e redução de aceto balsâmico.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "tarde",
@@ -831,21 +928,24 @@
     "preco": 85.0,
     "desc": "Burrata fresca, tomate-cereja, pesto de manjericão, azeite e pão de fermentação natural.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Fish and Chips",
     "preco": 75.0,
     "desc": "Peixe branco em massa Orly, batata palito, molho tártaro e limão-taiti.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Carpaccio Bovino com Pão",
     "preco": 69.0,
     "desc": "Molho de Dijon, parmesão, alcaparras, rúcula baby e pão tostado.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "noite",
@@ -860,49 +960,56 @@
     "preco": 69.0,
     "desc": "Cubos dourados com molho de mostarda e melaço e maionese defumada de alho.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": "/cardapio/fotos/provolone-a-milanesa.jpg?v=aad387cf"
    },
    {
     "nome": "Cogumelos na Manteiga",
     "preco": 65.0,
     "desc": "Shimeji, shiitake e paris com tomilho, alho e cebolinha.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Porção de Camarão Sete-Barbas",
     "preco": 90.0,
     "desc": "400 g de camarão sete-barbas. Acompanha uma ciabatta cortada.",
     "porcao": "400 g",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Porção de Filé Mignon ao Gorgonzola",
     "preco": 95.0,
     "desc": "360 g de filé mignon com molho de gorgonzola à parte. Acompanha uma ciabatta cortada.",
     "porcao": "360 g",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Pão Ciabatta à Parte",
     "preco": 10.0,
     "desc": "Uma ciabatta cortada.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Couve-Flor Empanada ao Agridoce",
     "preco": 35.0,
     "desc": "Panko, gergelim torrado, cebolinha e molho agridoce.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Batata Frita",
     "preco": 35.0,
     "desc": "Palito, crocante e sequinha.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "noite",
@@ -917,42 +1024,48 @@
     "preco": 49.0,
     "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Banana Split para 2",
     "preco": 79.0,
     "desc": "A receita original de 1904, de Latrobe (EUA), onde a banana split nasceu: banana, sorvete de creme, chocolate e morango, morango fresco, abacaxi, caldas de chocolate e caramelo, chantilly, amendoim e cereja.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Pudim de Leite Condensado",
     "preco": 16.0,
     "desc": "Liso, cremoso e com calda caramelizada brilhante.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Brownie com Frutas Vermelhas",
     "preco": 25.0,
     "desc": "Chocolate meio amargo, calda de frutas vermelhas e sorvete de baunilha.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Cocada Cremosa com Goiabada",
     "preco": 19.0,
     "desc": "Servida quente, com redução aveludada de goiabada cascão.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    },
    {
     "nome": "Cookie com Sorvete de Creme",
     "preco": 25.0,
     "desc": "Assado na hora com gotas de chocolate, servido morno.",
     "porcao": "",
-    "alcool": 0
+    "alcool": 0,
+    "foto": ""
    }
   ],
   "momento": "tarde",
