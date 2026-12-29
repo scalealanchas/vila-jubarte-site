@@ -49,10 +49,13 @@
     b.className = 'vj-cookies';
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', 'Cookies');
-    b.innerHTML = '<p>Usamos cookies para medir visitas e melhorar nossos anúncios. ' +
-      '<a href="/privacidade/">Saiba mais</a></p>' +
-      '<div><button type="button" data-c="nao">Recusar</button>' +
-      '<button type="button" data-c="sim" class="ok">Aceitar</button></div>';
+    var L = { en: ['We use cookies to measure visits and improve our ads.', 'Learn more', 'Decline', 'Accept'], es: ['Usamos cookies para medir visitas y mejorar nuestros anuncios.', 'Más información', 'Rechazar', 'Aceptar'],
+      fr: ['Nous utilisons des cookies pour mesurer les visites et améliorer nos annonces.', 'En savoir plus', 'Refuser', 'Accepter'], de: ['Wir verwenden Cookies, um Besuche zu messen und unsere Anzeigen zu verbessern.', 'Mehr erfahren', 'Ablehnen', 'Akzeptieren'],
+      it: ['Usiamo i cookie per misurare le visite e migliorare i nostri annunci.', 'Scopri di più', 'Rifiuta', 'Accetta'], nl: ['We gebruiken cookies om bezoeken te meten en onze advertenties te verbeteren.', 'Meer informatie', 'Weigeren', 'Accepteren'],
+      zh: ['我们使用 Cookie 统计访问并改进广告。', '了解更多', '拒绝', '接受'], ja: ['アクセス計測と広告改善のためにCookieを使用します。', '詳細', '拒否', '同意する'] }[(document.documentElement.lang || '').slice(0, 2)] || ['Usamos cookies para medir visitas e melhorar nossos anúncios.', 'Saiba mais', 'Recusar', 'Aceitar'];
+    b.innerHTML = '<p>' + L[0] + ' <a href="/privacidade/">' + L[1] + '</a></p>' +
+      '<div><button type="button" data-c="nao">' + L[2] + '</button>' +
+      '<button type="button" data-c="sim" class="ok">' + L[3] + '</button></div>';
     b.addEventListener('click', function (e) {
       var v = e.target.getAttribute && e.target.getAttribute('data-c');
       if (!v) return;
