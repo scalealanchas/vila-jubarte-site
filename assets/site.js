@@ -93,8 +93,9 @@
   function utm() { try { return JSON.parse(sessionStorage.getItem(CH_UTM)) || {}; } catch (e) { return {}; } }
 
   function linkZap(nome, original) {
-    var txt = 'Olá, Vila Jubarte!' + (nome ? ' Aqui é ' + nome.split(' ')[0] + '.' : '');
-    try { var t = new URL(original).searchParams.get('text'); if (t && !nome) txt = t; } catch (e) {}
+    var txt = 'Olá, Vila Jubarte!';
+    try { var t = new URL(original).searchParams.get('text'); if (t) txt = t.replace(/ Aqui é .*$/, ''); } catch (e) {}
+    if (nome) txt += ' Aqui é ' + nome.split(' ')[0] + '.';
     return 'https://wa.me/' + ZAP + '?text=' + encodeURIComponent(txt);
   }
   function mascara(v) {
