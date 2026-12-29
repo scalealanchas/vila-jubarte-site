@@ -81,6 +81,22 @@ header nav a:hover{color:var(--marinho)}
 </header>
 
 <style>
+@font-face{font-family:Cinzel;src:url(/reveillon/cinzel-600.woff2) format("woff2");font-weight:600;font-display:swap}
+.rv{display:block;position:relative;overflow:hidden;background:#081527;color:#fff;text-decoration:none}
+.rv>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rv::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,21,39,.93),rgba(8,21,39,.72) 60%,rgba(8,21,39,.55))}
+.rv .w{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:18px 32px;padding-block:26px}
+.rv strong{display:block;font:600 clamp(27px,3.6vw,44px)/1.1 Cinzel,Georgia,serif;font-variation-settings:normal}
+.rv strong i{font-style:normal;color:#E6C98F}
+.rv span{display:block;margin-top:6px;font-size:17px;line-height:1.45;color:#E4EAF2}
+.rv em{flex:none;font-style:normal;font-weight:700;font-size:18px;min-height:58px;padding:0 34px;display:inline-flex;align-items:center;justify-content:center;border-radius:3px;background:#E6C98F;color:#081527}
+.rv:hover em{background:#F1DBAE}.rv:focus-visible{outline:3px solid #7FB2E5;outline-offset:-3px}
+@media(max-width:760px){.rv .w{flex-direction:column;align-items:stretch;text-align:center;padding-block:24px}.rv::before{background:rgba(8,21,39,.74)}.rv span{font-size:16px}}
+</style>
+<a class="rv" id="rv" href="/reveillon/" data-ev="ver_reveillon" data-local="topo"><img src="img/reveillon-fogos.webp" alt=""><div class="w"><div><strong>Réveillon <i>2027</i></strong><span>Open bar e open food em Ilhabela, com show ao vivo. Em até 12x.</span></div><em>Reservar Réveillon</em></div></a>
+<script>if(Date.now()>=Date.parse('2027-01-01T04:00:00-03:00'))document.getElementById('rv').remove()</script>
+
+<style>
 .hero{position:relative;color:#fff;min-height:min(88vh,760px);display:flex;align-items:flex-end;overflow:hidden;background:var(--abismo)}
 .hero>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%;z-index:0}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,30,54,.94) 0%,rgba(11,30,54,.82) 38%,rgba(11,30,54,.25) 70%,rgba(11,30,54,.05) 100%)}
