@@ -10,13 +10,39 @@ import json
 import os
 import sys
 import urllib.request
+import zlib
 from datetime import date
 
+SISTEMA = "https://vilajubarte-new.v.frappe.cloud"
 API = "https://vilajubarte-new.v.frappe.cloud/api/method/vila_jubarte.api.publico.cardapio"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DADOS = os.path.join(RAIZ, "cardapio", "dados.json")
 SAIDA = os.path.join(RAIZ, "cardapio", "index.html")
 URL = "https://vilajubarteilhabela.com.br/"
+FOTOS = os.path.join(RAIZ, "cardapio", "fotos")  # miniaturas quadradas; nome = código do item em minúsculas
+
+
+def foto(i):
+    """Baixa a miniatura do item para cardapio/fotos/ e devolve o endereço dela no site.
+    Se o sistema não tiver foto (ou falhar), usa a que já estiver na pasta."""
+    nome = slug(i.get("code") or "") + ".jpg"
+    arq = os.path.join(FOTOS, nome)
+    mini = i.get("mini") or ""
+    if mini.startswith("/assets/"):
+        try:
+            req = urllib.request.Request(SISTEMA + mini, headers={"User-Agent": "vilajubarte-site"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                dados = r.read()
+            if dados[:2] == b"\xff\xd8":
+                os.makedirs(FOTOS, exist_ok=True)
+                with open(arq, "wb") as f:
+                    f.write(dados)
+        except Exception as e:
+            print(f"foto {nome}: {e}", file=sys.stderr)
+    if not os.path.exists(arq):
+        return ""
+    with open(arq, "rb") as f:
+        return f"/cardapio/fotos/{nome}?v={zlib.crc32(f.read()):08x}"
 
 
 def baixar():
@@ -35,6 +61,7 @@ def baixar():
                 "desc": i.get("desc") or "",
                 "porcao": i.get("porcao") or "",
                 "alcool": 1 if i.get("alcool") else 0,
+                "foto": foto(i),
             })
         if itens:
             secoes.append({"nome": s.get("nome") or "", "intro": s.get("intro") or "", "itens": itens,
@@ -108,7 +135,8 @@ def gerar(secoes):
         for i in s["itens"]:
             extra = " · ".join(x for x in [i["porcao"]] if x)
             itens.append(
-                '<li><div><h3>{n}</h3>{d}{e}</div><span class="p">{p}</span></li>'.format(
+                '<li>{f}<div><h3>{n}</h3>{d}{e}</div><span class="p">{p}</span></li>'.format(
+                    f=f'<img src="{html.escape(i["foto"])}" alt="{html.escape(i["nome"])}" width="84" height="84" loading="lazy" decoding="async">' if i.get("foto") else "",
                     n=html.escape(i["nome"]),
                     d=f'<p>{html.escape(i["desc"])}</p>' if i["desc"] else "",
                     e=f'<small>{html.escape(extra)}</small>' if extra else "",
@@ -170,6 +198,8 @@ h2{{font-size:24px;color:var(--marinho);margin:0 0 6px;font-variation-settings:"
 ul{{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--linha)}}
 li{{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--linha)}}
 h3{{font-size:17px;margin:0;font-weight:650}}
+li img{{flex:none;width:84px;height:84px;object-fit:cover;border-radius:14px;background:var(--pedra)}}
+li>div{{flex:1}}
 li p{{margin:4px 0 0;color:var(--sub);font-size:15px;line-height:1.55}}
 li small{{display:block;color:var(--sub);font-size:13.5px;margin-top:2px}}
 .p{{font-weight:800;color:var(--marinho);white-space:nowrap}}
@@ -192,7 +222,7 @@ footer a{{color:#fff}}
 </header>
 <main>
   <h1>Cardápio</h1>
-  <p class="lead">Av. Princesa Isabel, 683 – Perequê, Ilhabela · das 7h às 21h, fechado às terças · buffet de café da manhã das 7h às 10h30.</p>
+  <p class="lead">Av. Princesa Isabel, 683 – Perequê, Ilhabela · das 7h às 21h, fechado às terças · buffet de café da manhã das 7h às 11h.</p>
   {blocos}
   {aviso}
   <p class="atual">Preços em reais. Pode haver variação de itens conforme o dia.</p>
