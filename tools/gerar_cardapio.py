@@ -222,7 +222,7 @@ footer a{{color:#fff}}
 </header>
 <main>
   <h1>Cardápio</h1>
-  <p class="lead">Av. Princesa Isabel, 683 – Perequê, Ilhabela · das 7h às 23h, fechado às terças · buffet de café da manhã das 7h às 11h.</p>
+  <p class="lead">Av. Princesa Isabel, 683 – Perequê, Ilhabela · das 7h às 23h, <span data-depois="fechado às terças">todos os dias até 10/01, exceto 01/01</span> · buffet de café da manhã das 7h às 11h.</p>
   {blocos}
   {aviso}
   <p class="atual">Preços em reais. Pode haver variação de itens conforme o dia.</p>
@@ -242,6 +242,7 @@ footer a{{color:#fff}}
   }});
 }})();
 </script>
+<script>if(Date.now()>=Date.parse('2027-01-11T00:00:00-03:00'))document.querySelectorAll('[data-depois]').forEach(function(e){{var t=e.getAttribute('data-depois');t?e.textContent=t:e.remove()}})</script>
 </body>
 </html>
 """
