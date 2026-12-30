@@ -618,14 +618,6 @@
     "porcao": "",
     "alcool": 0,
     "foto": ""
-   },
-   {
-    "nome": "Queijo Minas na Chapa",
-    "preco": 20.0,
-    "desc": "Minas frescal dourado com orégano e azeite, em pão crocante com tomate.",
-    "porcao": "",
-    "alcool": 0,
-    "foto": ""
    }
   ],
   "momento": "manha",
@@ -699,14 +691,6 @@
   "nome": "Tapiocas & Crepiocas",
   "intro": "",
   "itens": [
-   {
-    "nome": "Tapioca Caprese com Queijo Minas",
-    "preco": 25.0,
-    "desc": "Minas frescal, tomate, manjericão e azeite extravirgem.",
-    "porcao": "",
-    "alcool": 0,
-    "foto": ""
-   },
    {
     "nome": "Tapioca de Muçarela, Presunto e Tomate",
     "preco": 20.0,
