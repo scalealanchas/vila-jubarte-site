@@ -257,7 +257,7 @@
     "desc": "",
     "porcao": "Lata 350 ml",
     "alcool": 0,
-    "foto": ""
+    "foto": "/cardapio/fotos/refri-coca-cola.jpg?v=37491732"
    },
    {
     "nome": "Coca Zero",
@@ -265,7 +265,7 @@
     "desc": "",
     "porcao": "Lata 350 ml",
     "alcool": 0,
-    "foto": ""
+    "foto": "/cardapio/fotos/refri-coca-zero.jpg?v=2b85fdb2"
    },
    {
     "nome": "Guaraná Antarctica",
@@ -273,7 +273,7 @@
     "desc": "",
     "porcao": "Lata 350 ml",
     "alcool": 0,
-    "foto": ""
+    "foto": "/cardapio/fotos/refri-guarana.jpg?v=a48dce3b"
    },
    {
     "nome": "Guaraná Antarctica Zero",
@@ -281,7 +281,7 @@
     "desc": "",
     "porcao": "Lata 350 ml",
     "alcool": 0,
-    "foto": ""
+    "foto": "/cardapio/fotos/refri-guarana-zero.jpg?v=42bc5678"
    },
    {
     "nome": "Água Tônica Antarctica",
@@ -289,7 +289,7 @@
     "desc": "",
     "porcao": "Lata 350 ml",
     "alcool": 0,
-    "foto": ""
+    "foto": "/cardapio/fotos/agua-tonica.jpg?v=7bb47c55"
    },
    {
     "nome": "Guaraná Antarctica",
@@ -297,7 +297,7 @@
     "desc": "",
     "porcao": "Garrafa de vidro 300 ml",
     "alcool": 0,
-    "foto": ""
+    "foto": "/cardapio/fotos/refri-guarana-vidro.jpg?v=2d214165"
    },
    {
     "nome": "Água sem gás",
@@ -545,7 +545,7 @@
     "desc": "",
     "porcao": "330 ml",
     "alcool": 1,
-    "foto": ""
+    "foto": "/cardapio/fotos/long-neck-corona.jpg?v=3a32f77d"
    },
    {
     "nome": "Stella Gold Long Neck",
@@ -553,7 +553,7 @@
     "desc": "",
     "porcao": "330 ml",
     "alcool": 1,
-    "foto": ""
+    "foto": "/cardapio/fotos/long-neck-stella-gold.jpg?v=f3b7a43c"
    },
    {
     "nome": "Corona Cero Long Neck",
@@ -561,7 +561,7 @@
     "desc": "Sem álcool.",
     "porcao": "330 ml",
     "alcool": 0,
-    "foto": ""
+    "foto": "/cardapio/fotos/long-neck-corona-cero.jpg?v=7ae1cdb0"
    },
    {
     "nome": "Patagonia Amber Lager",
