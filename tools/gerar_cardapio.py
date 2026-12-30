@@ -171,16 +171,16 @@ PAGINA = """<!DOCTYPE html>
 <link rel="icon" href="/img/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="/fontes/libre-caslon.woff2" crossorigin>
 <script src="/assets/site.js?v=3"></script>
 <script type="application/ld+json">{schema}</script>
 <style>
+@font-face{{font-family:"Libre Caslon";src:url(/fontes/libre-caslon.woff2) format("woff2");font-weight:400;font-display:swap}}
+@font-face{{font-family:"Source Sans";src:url(/fontes/source-sans.woff2) format("woff2");font-weight:200 900;font-display:swap}}
 :root{{--pedra:#EEF1F4;--marinho:#123258;--abismo:#0B1E36;--sub:#44566C;--linha:#DDE3EA}}
 *{{box-sizing:border-box;min-width:0}}
 html{{scroll-behavior:smooth;scroll-padding-top:128px}}
-body{{margin:0;color:var(--abismo);font:17px/1.65 Archivo,system-ui,sans-serif;overflow-x:clip}}
+body{{margin:0;color:var(--abismo);font:18px/1.6 "Source Sans",system-ui,sans-serif;overflow-x:clip}}
 a{{color:inherit}}
 header{{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}}
 .top{{max-width:960px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}}
@@ -190,10 +190,10 @@ nav{{display:flex;gap:8px;overflow-x:auto;padding:10px 20px;max-width:960px;marg
 nav::-webkit-scrollbar{{display:none}}
 nav a{{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--marinho);background:var(--pedra);border-radius:999px;padding:8px 14px}}
 main{{max-width:960px;margin:0 auto;padding:40px 20px 80px}}
-h1{{font-size:clamp(32px,5vw,46px);line-height:1.12;color:var(--marinho);margin:0 0 10px;font-variation-settings:"wdth" 108}}
+h1{{font-family:"Libre Caslon",Georgia,serif;font-weight:400;font-size:clamp(32px,5vw,46px);line-height:1.12;color:var(--marinho);margin:0 0 10px}}
 .lead{{color:var(--sub);margin:0 0 32px}}
 section{{margin-top:44px}}
-h2{{font-size:24px;color:var(--marinho);margin:0 0 6px;font-variation-settings:"wdth" 108}}
+h2{{font-family:"Libre Caslon",Georgia,serif;font-weight:400;font-size:24px;color:var(--marinho);margin:0 0 6px}}
 .intro{{color:var(--sub);margin:0 0 8px}}
 ul{{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--linha)}}
 li{{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--linha)}}
@@ -211,7 +211,7 @@ footer a{{color:#fff}}
 .vj-cookies{{position:fixed;left:16px;right:16px;bottom:16px;z-index:40;max-width:520px;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:16px 18px;box-shadow:0 12px 40px rgba(11,30,54,.18);display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:14.5px;line-height:1.45}}
 .vj-cookies p{{margin:0;flex:1 1 220px}}
 .vj-cookies div{{display:flex;gap:8px}}
-.vj-cookies button{{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--linha);background:#fff;color:var(--marinho);font:600 14px Archivo,system-ui,sans-serif;cursor:pointer}}
+.vj-cookies button{{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--linha);background:#fff;color:var(--marinho);font:600 14px "Source Sans",system-ui,sans-serif;cursor:pointer}}
 .vj-cookies button.ok{{background:var(--marinho);border-color:var(--marinho);color:#fff}}
 </style>
 </head>
